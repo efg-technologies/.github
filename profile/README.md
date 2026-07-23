@@ -34,4 +34,4 @@ We build Zeed: a Chromium-based AI browser and a small family of tools around it
 
 ---
 
-**日本語:** [EFG technologies](https://efg-technologies.com) は、Linux ファーストの AI ブラウザ「Zeed」を開発しています。Chromium ベースで、開いているタブやメモを文脈として一緒に考え、頼めば操作も代行します。データは端末の外に出さず、テレメトリは匿名 2 イベントのみ (opt-in、デフォルト OFF)。LLM は OpenRouter 経由で好きなモデルを選び、料金はプロバイダに直接支払う方式です。暗号資産・ニュースフィード・広告を載せない「引き算」の設計を貫いています。インストール方法は [zeed.run](https://zeed.run) へ。
+**日本語:** [株式会社EFG technologies](https://efg-technologies.com) は、Linux ファーストの AI ブラウザ「Zeed」を開発しています。Chromium ベースで、開いているタブやメモを文脈として一緒に考え、頼めば操作も代行します。データは端末の外に出さず、テレメトリは匿名 2 イベントのみ (opt-in、デフォルト OFF)。LLM は OpenRouter 経由で好きなモデルを選び、料金はプロバイダに直接支払う方式です。暗号資産・ニュースフィード・広告を載せない「引き算」の設計を貫いています。インストール方法は [zeed.run](https://zeed.run) へ。
